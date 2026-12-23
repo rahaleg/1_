@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>رحال | تيشيرتات أوفرسايز بخط عربي — RAHAL</title>
+<meta name="description" content="رحال — براند مصري للتيشيرتات الأوفرسايز بخط عربي. ثلاث تصاميم، مقاسات من S لـ XXL، شحن لكل محافظات مصر والدفع عند الاستلام.">
+<link rel="canonical" href="https://rahaleg.github.io/">
+<meta name="theme-color" content="#08080a">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="رحال — RAHAL">
+<meta property="og:title" content="رحال | تيشيرتات أوفرسايز بخط عربي">
+<meta property="og:description" content="براند مصري صغير. تيشيرتات أوفرسايز بخط عربي، بتطبع بكميات محدودة. شحن لكل محافظات مصر.">
+<meta property="og:image" content="https://rahaleg.github.io/images/og-cover.jpg">
+<meta property="og:url" content="https://rahaleg.github.io/">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="images/favicon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+
+<link rel="preload" href="assets/fonts/amiri-400-arabic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/fonts/fonts.css">
+<link rel="stylesheet" href="assets/css/style.css">
+
+<script>
+  try {
+    if (localStorage.getItem('rahal.lang') === 'en') {
+      document.documentElement.lang = 'en';
+      document.documentElement.dir = 'ltr';
+    }
+  } catch (e) {}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ClothingStore",
+  "name": "رحال — RAHAL",
+  "alternateName": "Rahal",
+  "description": "براند مصري للتيشيرتات الأوفرسايز بخط عربي.",
+  "url": "https://rahaleg.github.io/",
+  "image": "https://rahaleg.github.io/images/og-cover.jpg",
+  "currenciesAccepted": "EGP",
+  "paymentAccepted": "Cash on delivery",
+  "areaServed": "EG"
+}
+</script>
+</head>
+<body data-page="home">
+
+<a class="skip-link" href="#main">تخطى للمحتوى</a>
+<div id="site-top"></div>
+
+<main id="main">
+  <!-- ===================== الانترو ===================== -->
+  <section class="intro" id="intro">
+    <canvas class="intro__stars" id="introStars" aria-hidden="true"></canvas>
+    <div class="intro__overlay" aria-hidden="true"></div>
+    <div class="wrap intro__inner">
+      <img class="intro__logo intro__logo--ar" src="images/logo-ar-intro.png" alt="رحال" width="1200" height="800" fetchpriority="high">
+      <img class="intro__logo intro__logo--en" src="images/logo-en-intro.png" alt="RAHAL" width="1200" height="800" fetchpriority="high">
+      <p class="intro__tag" data-i18n="hero.tagline">تيشيرتات أوفرسايز بخط عربي</p>
+      <a class="intro__cta" href="shop.html" data-i18n="hero.cta1">اتفرج على الكولكشن</a>
+    </div>
+  </section>
+
+  <!-- ===================== الكولكشن ===================== -->
+  <section class="section">
+    <div class="wrap">
+      <div class="grid-products" id="featuredGrid" aria-live="polite"></div>
+      <div class="sec-foot"><a class="sec-head__link" href="shop.html" data-i18n="home.viewAll">كل المنتجات</a></div>
+    </div>
+  </section>
+
+  <!-- ===================== قطعة مختارة ===================== -->
+  <section class="section section--line">
+    <div class="wrap">
+      <div class="feature" id="featureBlock"></div>
+    </div>
+  </section>
+
+  <!-- ===================== التصاميم ===================== -->
+  <section class="section">
+    <div class="wrap">
+      <div class="mosaic" id="designGrid"></div>
+    </div>
+  </section>
+</main>
+
+<div id="site-footer"></div>
+
+<script src="assets/js/config.js"></script>
+<script src="assets/js/i18n.js"></script>
+<script src="assets/js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>تواصل معنا | رحال — RAHAL</title>
+<meta name="description" content="كلّمنا على تيك توك أو إنستجرام. بنرد في نفس اليوم.">
+<link rel="canonical" href="https://rahaleg.github.io/contact.html">
+<meta name="theme-color" content="#08080a">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="images/favicon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+<link rel="preload" href="assets/fonts/amiri-400-arabic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/fonts/fonts.css">
+<link rel="stylesheet" href="assets/css/style.css">
+<script>
+  try {
+    if (localStorage.getItem('rahal.lang') === 'en') {
+      document.documentElement.lang = 'en';
+      document.documentElement.dir = 'ltr';
+    }
+  } catch (e) {}
+</script>
+</head>
+<body data-page="info">
+
+<a class="skip-link" href="#main">تخطى للمحتوى</a>
+<div id="site-top"></div>
+
+<main id="main">
+  <section class="page-head">
+    <div class="wrap">
+      <h1 data-i18n="contact.h1">كلّمنا</h1>
+    </div>
+  </section>
+
+  <section class="section section--tight">
+    <div class="wrap">
+      <div class="contact-cards" id="contactList"></div>
+
+      <div class="prose" style="margin-top:2.5rem">
+        <h2 data-i18n="contact.h2.before">قبل ما تكلمنا</h2>
+        <ul>
+          <li data-i18n="contact.li.1">لو عندك سؤال عن طلب موجود، ابعت رقم الطلب معاك (زي RH-261222-1234).</li>
+          <li><span data-i18n="contact.li.2a">أسعار الشحن ومواعيد التوصيل كلها في</span> <a href="shipping-returns.html" data-i18n="contact.li.2b">صفحة الشحن والإرجاع</a>.</li>
+          <li><span data-i18n="contact.li.3a">لو محتار في المقاس،</span> <a href="size-guide.html" data-i18n="contact.li.3b">دليل المقاسات</a> <span data-i18n="contact.li.3c">فيه الجدول وطريقة القياس.</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+</main>
+
+<div id="site-footer"></div>
+
+<script src="assets/js/config.js"></script>
+<script src="assets/js/i18n.js"></script>
+<script src="assets/js/app.js"></script>
+<script>
+  (function () {
+    var R = window.RAHAL;
+    var mount = document.getElementById('contactList');
+    if (!R || !mount) return;
+    var c = R.config.contact || {};
+    var en = R.isEn();
+    var items = [];
+
+    function add(label, value, href) {
+      items.push({ label: label, value: value, href: href });
+    }
+
+    if (c.tiktok) add('TikTok', '@' + c.tiktok.replace(/^@/, ''), 'https://www.tiktok.com/@' + c.tiktok.replace(/^@/, ''));
+    if (c.instagram) add('Instagram', '@' + c.instagram.replace(/^@/, ''), 'https://instagram.com/' + c.instagram.replace(/^@/, ''));
+    if (c.facebook) add('Facebook', c.facebook, 'https://facebook.com/' + c.facebook);
+    if (c.whatsapp) add('WhatsApp', '+' + c.whatsapp.replace(/\D/g, ''), 'https://wa.me/' + c.whatsapp.replace(/\D/g, ''));
+    if (c.email) add(en ? 'Email' : 'إيميل', c.email, 'mailto:' + c.email);
+
+    if (!items.length) {
+      mount.innerHTML = '<div class="contact-card"><div><div class="contact-card__k">' +
+        (en ? 'Contact' : 'تواصل') + '</div><div class="contact-card__v" style="direction:inherit;font-weight:400;color:var(--muted)">' +
+        (en ? 'Our accounts are being set up. You can still order from the shop.' : 'حساباتنا لسه بتتظبط. تقدر تطلب من المتجر عادي.') +
+        '</div></div></div>';
+      return;
+    }
+
+    mount.innerHTML = items.map(function (i) {
+      return '<a class="contact-card" href="' + i.href + '"' + (i.href.indexOf('http') === 0 ? ' target="_blank" rel="noopener"' : '') + '>' +
+        '<div><div class="contact-card__k">' + i.label + '</div><div class="contact-card__v">' + i.value + '</div></div>' +
+        '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5l8 7-8 7z"/></svg>' +
+      '</a>';
+    }).join('');
+
+    document.addEventListener('rahal:lang', function () { location.reload(); });
+  })();
+</script>
+</body>
+</html>

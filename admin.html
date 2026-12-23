@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>إضافة منتجات | رحال</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#08080a">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/fonts/fonts.css">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body data-page="admin">
+
+<header class="site-header">
+  <div class="wrap site-header__inner">
+    <a class="brand" href="index.html" aria-label="رحال">
+      <img class="brand__logo" src="images/logo-ar-big.png" alt="رحال" width="600" height="311">
+    </a>
+    <div class="header-actions">
+      <span class="admin-tag">إضافة منتجات</span>
+      <a class="btn btn--ghost btn--sm" href="index.html">الموقع</a>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="section admin">
+    <div class="wrap">
+
+      <div class="admin-note">
+        <p>الصفحة دي ليك إنت بس — مش مربوطة بأي لينك في الموقع، وبتشتغل على موبايلك.</p>
+        <p class="muted" id="tokenNote">التوكن بيتحفظ على الجهاز ده بس، ومش بيتبعت لأي مكان غير github.com.</p>
+      </div>
+
+      <div class="admin-drop" id="dropZone">
+        <input type="file" id="fileInput" accept="image/*" multiple hidden>
+        <button class="btn" type="button" id="pickBtn">اختار صور المنتج</button>
+        <p class="muted admin-drop__hint">أو اسحب الصور وارميها هنا. أول ما تضيف صورة، الكارت بيظهر تحت لوحده.</p>
+      </div>
+
+      <div id="stagedList" class="admin-list"></div>
+
+      <div class="admin-actions">
+        <button class="btn" type="button" id="saveBtn">احفظ وانشر على الموقع</button>
+        <button class="btn btn--ghost" type="button" id="downloadBtn">نزّل الملفات</button>
+        <span class="admin-status" id="saveStatus" role="status" aria-live="polite"></span>
+      </div>
+
+      <details class="admin-existing" id="existingBox">
+        <summary>المنتجات اللي على الموقع (تعديل أو مسح)</summary>
+        <div id="existingList" class="admin-existing__list"></div>
+      </details>
+
+      <details class="admin-settings">
+        <summary>إعدادات GitHub والتوكن</summary>
+        <div class="admin-settings__grid">
+          <label class="field"><span class="field__label">اسم الحساب</span>
+            <input class="input" id="ghOwner" type="text" autocomplete="off" placeholder="rahaleg"></label>
+          <label class="field"><span class="field__label">اسم الريبو</span>
+            <input class="input" id="ghRepo" type="text" autocomplete="off" placeholder="rahal-site"></label>
+          <label class="field"><span class="field__label">الفرع</span>
+            <input class="input" id="ghBranch" type="text" autocomplete="off" placeholder="main"></label>
+          <label class="field field--wide"><span class="field__label">التوكن (Contents: Read and write)</span>
+            <input class="input" id="ghToken" type="password" autocomplete="off" placeholder="github_pat_..."></label>
+        </div>
+        <p class="muted" style="font-size:0.85rem">
+          التوكن بيتحفظ في المتصفح على الجهاز ده بس، ومش بيتبعت لأي مكان غير <code>api.github.com</code>.
+          اعمل واحد من <a id="tokenLink" href="https://github.com/settings/personal-access-tokens/new?name=rahal-admin&contents=write&expires_in=90" target="_blank" rel="noopener">اللينك ده</a>
+          (اختار الريبو بتاع الموقع، و Contents = Read and write).
+        </p>
+        <button class="btn btn--ghost btn--sm" type="button" id="saveSettings">احفظ الإعدادات على الجهاز</button>
+      </details>
+
+    </div>
+  </section>
+</main>
+
+<script src="data/products.js"></script>
+<script src="assets/js/admin.js"></script>
+</body>
+</html>

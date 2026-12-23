@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+Disallow: /cart.html
+Disallow: /checkout.html
+
+Sitemap: https://rahaleg.github.io/sitemap.xml
+
+# لوحة الإضافة مش للعامة
+Disallow: /admin.html
