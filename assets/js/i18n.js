@@ -23,8 +23,8 @@ window.RAHAL_I18N = {
 
   /* --- الهيرو --- */
   'hero.eyebrow': 'Egyptian brand',
-  'hero.tagline': 'Oversized tees with Arabic calligraphy.',
-  'hero.cta1': 'Shop the collection',
+  'hero.tagline': 'Keep Going, Your Journey Is Just Beginning',
+  'hero.cta1': 'Enter Store',
   'hero.cta2': 'The story',
   'hero.meta1': '3 designs',
   'hero.meta2': 'Sizes S–XXL',
