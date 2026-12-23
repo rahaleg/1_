@@ -1,0 +1,25 @@
+[
+ {
+  "update_id": 2000001,
+  "message": {
+   "message_id": 1,
+   "from": {
+    "id": 999
+   },
+   "chat": {
+    "id": 999,
+    "type": "private"
+   },
+   "date": 1797993100,
+   "photo": [
+    {
+     "file_id": "x",
+     "width": 800,
+     "height": 800,
+     "file_size": 1000
+    }
+   ],
+   "caption": "منتج مش بتاعه | 100"
+  }
+ }
+]

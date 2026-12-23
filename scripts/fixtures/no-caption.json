@@ -1,0 +1,24 @@
+[
+ {
+  "update_id": 2000002,
+  "message": {
+   "message_id": 2,
+   "from": {
+    "id": 1682507009
+   },
+   "chat": {
+    "id": 1682507009,
+    "type": "private"
+   },
+   "date": 1797993200,
+   "photo": [
+    {
+     "file_id": "x",
+     "width": 800,
+     "height": 800,
+     "file_size": 1000
+    }
+   ]
+  }
+ }
+]
